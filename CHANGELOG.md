@@ -1,3 +1,19 @@
+## [2.8.76](https://github.com/aequitas-aod/aequitas-frontend/compare/v2.8.75...v2.8.76) (2026-12-16)
+
+### Dependency updates
+
+* **deps:** update dependency @hookform/resolvers to v7.0.15 ([#994](https://github.com/aequitas-aod/aequitas-frontend/issues/994)) ([33487e9](https://github.com/aequitas-aod/aequitas-frontend/commit/33487e9f94135b39c8ff7ed4a60bc23404db80ee))
+* **deps:** update dependency @hookform/resolvers to v7.0.16 ([#995](https://github.com/aequitas-aod/aequitas-frontend/issues/995)) ([6c4430c](https://github.com/aequitas-aod/aequitas-frontend/commit/6c4430c604d273649fd24aa65cd7399f5cf857ef))
+* **deps:** update dependency @hookform/resolvers to v7.0.20 ([#998](https://github.com/aequitas-aod/aequitas-frontend/issues/998)) ([f795eb6](https://github.com/aequitas-aod/aequitas-frontend/commit/f795eb6e990d73885c7b1322c01af5107769b025))
+* **deps:** update dependency @types/papaparse to v5.5.3 ([#996](https://github.com/aequitas-aod/aequitas-frontend/issues/996)) ([a96122c](https://github.com/aequitas-aod/aequitas-frontend/commit/a96122c817e50fc21a762188370b5788342f34d5))
+* **deps:** update dependency next-intl to v4.17.3 ([#999](https://github.com/aequitas-aod/aequitas-frontend/issues/999)) ([c8d86dc](https://github.com/aequitas-aod/aequitas-frontend/commit/c8d86dcb02802aebeb4ad5585d7c7f0a96be4588))
+* **deps:** update dependency papaparse to v5.7.2 ([#1000](https://github.com/aequitas-aod/aequitas-frontend/issues/1000)) ([c0d99a2](https://github.com/aequitas-aod/aequitas-frontend/commit/c0d99a2d633aaf586062b5e6dab0a52e62a17cee))
+* **deps:** update dependency prettier to v3.10.3 ([#997](https://github.com/aequitas-aod/aequitas-frontend/issues/997)) ([a5192ae](https://github.com/aequitas-aod/aequitas-frontend/commit/a5192aeb899232ac8f4f138242ec1f92eb3d0698))
+
+### Bug Fixes
+
+* **deps:** update dependency next to v16.5.2 ([#1001](https://github.com/aequitas-aod/aequitas-frontend/issues/1001)) ([ca9fba4](https://github.com/aequitas-aod/aequitas-frontend/commit/ca9fba47190a87cbfb5ada796c66942aa63c17a2))
+
 ## [2.8.75](https://github.com/aequitas-aod/aequitas-frontend/compare/v2.8.74...v2.8.75) (2026-12-13)
 
 ### Dependency updates
