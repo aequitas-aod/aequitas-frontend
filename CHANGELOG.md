@@ -1,3 +1,16 @@
+## [2.8.77](https://github.com/aequitas-aod/aequitas-frontend/compare/v2.8.76...v2.8.77) (2026-12-19)
+
+### Dependency updates
+
+* **deps:** update dependency @hookform/resolvers to v7.0.22 ([#1003](https://github.com/aequitas-aod/aequitas-frontend/issues/1003)) ([ac1ae2c](https://github.com/aequitas-aod/aequitas-frontend/commit/ac1ae2cc07ce269e3574787924e77bde31444e88))
+* **deps:** update dependency html-react-parser to v6.1.13 ([#1004](https://github.com/aequitas-aod/aequitas-frontend/issues/1004)) ([d4eb707](https://github.com/aequitas-aod/aequitas-frontend/commit/d4eb7078d24f6a1920d33827fb5af64aa70afe0f))
+* **deps:** update dependency next-intl to v4.17.4 ([#1007](https://github.com/aequitas-aod/aequitas-frontend/issues/1007)) ([d6a337c](https://github.com/aequitas-aod/aequitas-frontend/commit/d6a337ceb5a7ea673b1c576cf6102f4e2048c9b0))
+* **deps:** update radix-ui-primitives monorepo ([#1005](https://github.com/aequitas-aod/aequitas-frontend/issues/1005)) ([94d81d3](https://github.com/aequitas-aod/aequitas-frontend/commit/94d81d3d486fde97fd5ac08da673ed49f4ed3edd))
+
+### Bug Fixes
+
+* **deps:** update dependency next to v16.5.3 ([#1008](https://github.com/aequitas-aod/aequitas-frontend/issues/1008)) ([abba21d](https://github.com/aequitas-aod/aequitas-frontend/commit/abba21daac34a1128fc0505cc0dd9b270f762367))
+
 ## [2.8.76](https://github.com/aequitas-aod/aequitas-frontend/compare/v2.8.75...v2.8.76) (2026-12-16)
 
 ### Dependency updates
