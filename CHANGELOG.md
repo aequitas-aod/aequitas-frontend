@@ -1,3 +1,18 @@
+## [2.8.78](https://github.com/aequitas-aod/aequitas-frontend/compare/v2.8.77...v2.8.78) (2026-12-20)
+
+### Dependency updates
+
+* **deps:** update dependency @hookform/resolvers to v7.0.24 ([#1013](https://github.com/aequitas-aod/aequitas-frontend/issues/1013)) ([4611cd7](https://github.com/aequitas-aod/aequitas-frontend/commit/4611cd7f92f0e89f69dc88e589d58e057df88a17))
+* **deps:** update dependency @radix-ui/react-slider to v1.7.1 ([#1006](https://github.com/aequitas-aod/aequitas-frontend/issues/1006)) ([4e94e55](https://github.com/aequitas-aod/aequitas-frontend/commit/4e94e551c32084f45da7adef8c3f7b203bc6368d))
+* **deps:** update dependency lucide-react to v1.94.0 ([#1002](https://github.com/aequitas-aod/aequitas-frontend/issues/1002)) ([fd5556d](https://github.com/aequitas-aod/aequitas-frontend/commit/fd5556de6e373d2c10de2b2de63e041e13d2f57e))
+* **deps:** update dependency react-hook-form to v7.94.0 ([#1011](https://github.com/aequitas-aod/aequitas-frontend/issues/1011)) ([5b47c10](https://github.com/aequitas-aod/aequitas-frontend/commit/5b47c1014aaa598389aa8c79dd482f7597fa4b33))
+* **deps:** update dependency typescript to v7.1.2 ([#1010](https://github.com/aequitas-aod/aequitas-frontend/issues/1010)) ([be43d91](https://github.com/aequitas-aod/aequitas-frontend/commit/be43d91a82907ebad0f2704fd9cb6b3e07caf52b))
+* **deps:** update tanstack-query monorepo to v5.108.9 ([#1009](https://github.com/aequitas-aod/aequitas-frontend/issues/1009)) ([2235788](https://github.com/aequitas-aod/aequitas-frontend/commit/22357886fb934ef6ee780bf53ca225908f907214))
+
+### Bug Fixes
+
+* **deps:** update dependency short-uuid to v7 ([#1012](https://github.com/aequitas-aod/aequitas-frontend/issues/1012)) ([5613deb](https://github.com/aequitas-aod/aequitas-frontend/commit/5613deb9cad28fd772a29108c621ebb5b7149f4b))
+
 ## [2.8.77](https://github.com/aequitas-aod/aequitas-frontend/compare/v2.8.76...v2.8.77) (2026-12-19)
 
 ### Dependency updates
